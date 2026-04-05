@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <title>Beemsurvival</title>
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="style.css">
+        <link rel="shortcut icon" href="assets/favicon.ico" type="image/x-icon">
+    </head>
+    <body>
+        <svg>
+            <filter id="damageFilter" color-interpolation-filters="linearRGB" filterUnits="objectBoundingBox" primitiveUnits="userSpaceOnUse">
+                <feColorMatrix type="matrix" values="
+            0 0 0 1 0
+            0 0 0 0 0
+            0 0 0 0 0
+            0 0 0 1 0" x="0%" y="0%" width="100%" height="100%" in="SourceGraphic" result="colormatrix"/>
+            </filter>
+        </svg>
+        <div id="ingame">
+            <div id="ingameBackground"></div>
+            <div id="player"></div>
+            <div id="playerHitbox"></div>
+            <div id="entityList">
+                
+            </div>
+            <div id="itemSwing"></div>
+            <div id="stats">
+                <div id="healthBar">
+                    <div id="health"></div>
+                    <div id="healthText">1/1</div>
+                </div>
+                <div>FPS: <span id="fpsDisplay">0</span></div>
+            </div>
+            <div id="hotbar">
+                <div class="inventorySlot" id="inventorySlot0" data-id="0"><div class="inventoryImageSlot" id="inventoryImage0"></div></div>
+                <div class="inventorySlot" id="inventorySlot1" data-id="1"><div class="inventoryImageSlot" id="inventoryImage1"></div></div>
+                <div class="inventorySlot" id="inventorySlot2" data-id="2"><div class="inventoryImageSlot" id="inventoryImage2"></div></div>
+                <div class="inventorySlot" id="inventorySlot3" data-id="3"><div class="inventoryImageSlot" id="inventoryImage3"></div></div>
+                <div class="inventorySlot" id="inventorySlot4" data-id="4"><div class="inventoryImageSlot" id="inventoryImage4"></div></div>
+                <div class="inventorySlot" id="inventorySlot5" data-id="5"><div class="inventoryImageSlot" id="inventoryImage5"></div></div>
+                <div class="inventorySlot" id="inventorySlot6" data-id="6"><div class="inventoryImageSlot" id="inventoryImage6"></div></div>
+                <div class="inventorySlot" id="inventorySlot7" data-id="7"><div class="inventoryImageSlot" id="inventoryImage7"></div></div>
+                <div class="inventorySlot" id="inventorySlot8" data-id="8"><div class="inventoryImageSlot" id="inventoryImage8"></div></div>
+            </div>
+            <div id="inventory">
+                <div id="materialInventory">
+                    <div id="material0" data-value="wood">Wood: 0</div>
+                    <div id="material1" data-value="stone">Stone: 0</div>
+                    <div id="material2" data-value="what">What: 0</div>
+                </div>
+            </div>
+            <div id="itemInfo">
+                <div id="itemName">test</div>
+                <div id="itemDescription">test</div>
+                <div id="itemStats">test</div>
+            </div>
+            <div id="dead">
+                <div id="gameOverText">you die</div>
+                <button id="gameOverRespawn">Respawn</button>
+            </div>
+        </div>
+        <script src="everyEntity.js"></script>
+        <script src="everyItem.js"></script>
+        <script src="script.js"></script>
+    </body>
+</html>
